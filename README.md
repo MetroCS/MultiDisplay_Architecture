@@ -81,12 +81,6 @@ Rather than running heavy desktop environments on physical display hardware, the
 
 ---
 
-### Remote Display Clients (Hardware & GPU Considerations)
-* **Client-Side Rendering Load:** While the server handles API polling, module logic, and HTML/asset serving, *all visual compositing happens locally on each client's browser*. Modules that dynamically scale high-resolution images, play embedded videos/movies, or animate transitions place non-trivial demands on the client's GPU.
-* **Lightweight OS, Capable GPU:** Although client machines only need a minimal desktop environment (or X11/Wayland session running a fullscreen kiosk browser), the hardware should support **hardware-accelerated video decoding** and **WebGL/2D canvas compositing**. Ensure hardware acceleration is enabled in the kiosk browser (e.g., verifying `chrome://gpu` in Chromium) so video playback and image scaling do not fall back to CPU software rendering, which can cause frame drops or thermal throttling on low-power SBCs.
-
----
-
 ## 3. Replication & Setup Guide
 
 ### Step 1: Clone MagicMirror² Instances
