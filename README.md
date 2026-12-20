@@ -451,3 +451,7 @@ To run the update check automatically every morning at 7:00 AM (`crontab -e`):
 ```cron
 0 7 * * * $HOME/bin/check-mm-updates >/dev/null 2>&1
 ```
+---
+---
+
+This work is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/
